@@ -1,4 +1,4 @@
-## #Bitstarz Clone
+# Bitstarz Clone
 
 # React + TypeScript + Vite
 
