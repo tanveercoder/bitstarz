@@ -1,16 +1,48 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 @import "tailwindcss";
-:root {
-  font-family: "Inter", Helvetica, Arial, sans-serif;
-  font-size: 14px;
-  letter-spacing: -0.2px;
-  line-height: 1.4;
 
-  color: #161421;
-  background-color: #242424;
+@theme {
+  /* Define your custom keyframes directly within @theme */
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  @keyframes testimonialAnimation {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(0%);
+    }
+  }
+
+  @keyframes swiperAnimation {
+    0% {
+      transform: translateX(20%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  @keyframes iconLeftSlideAnimation {
+    0% {
+      transform: translateX(15px);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  --animate-testimonial-slide: testimonialAnimation 80s linear infinite;
+  --animate-award-slide: swiperAnimation 80s linear infinite;
+  --animate-crypto-icon-slide: iconLeftSlideAnimation 60s linear infinite;
+
+  --font-Montserrat: "Montserrat", sans-serif;
+  --font-Inter: "Inter", sans-serif;
+  --font-Poppins: "Poppins", sans-serif;
+  --font-DM-Sans: "DM Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#1b1928] text-[#161421] font-Inter text-sm;
+  }
 }
