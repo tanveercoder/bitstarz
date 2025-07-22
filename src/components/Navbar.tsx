@@ -1,15 +1,26 @@
 import { CgMenuLeft } from "react-icons/cg";
+import { AiOutlineClose } from "react-icons/ai";
 import BitstarzLogo from "/bitstarz-logo.svg";
 import { BiSearch } from "react-icons/bi";
+import useSidebarStore from "../stores/sidebarStore";
 const Navbar = () => {
+  const isOpen = useSidebarStore((state) => state.isOpen);
+  const toggleSidebar = useSidebarStore((state) => state.toggleSidebar);
   return (
     <div className="fixed left-0 top-0 w-full z-50 ">
       <div
         className="flex bg-[#0d0d0d] shadow-[0_4px_12px_rgba(22,20,33,.2)] h-[56px]
         items-center flex-nowrap relative space-x-5 lg:px-5"
       >
-        <button className="bg-transparent border-0 cursor-pointer h-[36px] px-5 w-[38px] ">
-          <CgMenuLeft className="text-3xl text-white" />
+        <button
+          className="bg-transparent border-0 cursor-pointer h-[36px] px-5 w-[38px] "
+          onClick={toggleSidebar}
+        >
+          {isOpen ? (
+            <AiOutlineClose className="text-3xl text-white" />
+          ) : (
+            <CgMenuLeft className="text-3xl text-white" />
+          )}
         </button>
         <a href="/">
           <img
