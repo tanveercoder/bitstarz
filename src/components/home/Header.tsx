@@ -87,7 +87,7 @@ const Header = () => {
                           {currencies.map((currency) => (
                             <li
                               key={currency.symbol}
-                              className="flex items-center p-[10px] hover:bg-[#f2f6f9] cursor-pointer"
+                              className="flex items-center p-[10px] hover:bg-[#f2f6f9] cursor-pointer border-b border-[#dfe4e8]"
                               onClick={() => {
                                 setSelectedCurrency(currency);
                                 toggleDropDown();
