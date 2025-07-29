@@ -1,5 +1,3 @@
-import { CgMenuLeft } from "react-icons/cg";
-import { AiOutlineClose } from "react-icons/ai";
 import BitstarzLogo from "/bitstarz-logo.svg";
 import { BiSearch } from "react-icons/bi";
 import useSidebarStore from "../../stores/sidebarStore";
@@ -16,14 +14,30 @@ const Navbar = () => {
         items-center flex-nowrap relative space-x-5 lg:px-5"
       >
         <button
-          className="bg-transparent border-0 cursor-pointer h-[36px] px-5 w-[38px] "
+          data-cy="cy-navbar__menu"
+          // Tailwind classes for the button container
+          className="flex items-center justify-center w-[50px] h-[50px] rounded-full cursor-pointer relative
+                 transition-colors duration-300 ease-in-out shadow-md focus:outline-none"
           onClick={toggleSidebar}
         >
-          {isOpen ? (
-            <AiOutlineClose className="text-3xl text-white" />
-          ) : (
-            <CgMenuLeft className="text-3xl text-white" />
-          )}
+          {/* Container for the hamburger lines to manage spacing and rotation origin */}
+          <div className="relative flex flex-col justify-between w-[60%] h-[20px]">
+            {/* Top line */}
+            <span
+              className={`block w-[80%] h-[3px] bg-white rounded-sm transition-all duration-300 ease-in-out
+                      ${isOpen ? "rotate-45 translate-y-[8.5px]" : ""}`}
+            ></span>
+            {/* Middle line */}
+            <span
+              className={`block w-full h-[3px] bg-white rounded-sm transition-all duration-300 ease-in-out
+                      ${isOpen ? "opacity-0" : ""}`}
+            ></span>
+            {/* Bottom line */}
+            <span
+              className={`block w-[80%] h-[3px] bg-white rounded-sm transition-all duration-300 ease-in-out
+                      ${isOpen ? "-rotate-45 -translate-y-[8.5px]" : ""}`}
+            ></span>
+          </div>
         </button>
         <a href="/">
           <img
