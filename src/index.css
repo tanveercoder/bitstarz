@@ -39,10 +39,35 @@
   --font-Inter: "Inter", sans-serif;
   --font-Poppins: "Poppins", sans-serif;
   --font-DM-Sans: "DM Sans", sans-serif;
+  --white: 255, 255, 255;
+  --bg-color: rgba(var(--white), 0.15);
+  --bg-color-hover: rgba(var(--white), 0.25);
+  --bg-color-click: rgba(var(--white), 0.35);
+  --color-disabled: rgba(var(--white), 0.5);
+  --bg-color-disabled: rgba(var(--white), 0.1);
 }
 
 @layer base {
   body {
     @apply bg-[#1b1928] text-[#161421] font-Inter text-sm;
   }
+}
+
+.social-icon-telegram {
+  /* This class sets the specific background image for Telegram */
+  background-image: url(https://frontend-prod.b6zcdn.com/img/telegram.3d03fa7.png);
+}
+
+.social-icon-facebook {
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMzIgMzIiPgo8cGF0aCBkPSJNMTkgNmg1di02aC01Yy0zLjg2IDAtNyAzLjE0LTcgN3YzaC00djZoNHYxNmg2di0xNmg1bDEtNmgtNnYtM2MwLTAuNTQyIDAuNDU4LTEgMS0xeiIgZmlsbD0id2hpdGUiPjwvcGF0aD4KPC9zdmc+Cg==);
+}
+
+.social-icon-x {
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE4LjI0MzkgMi4yNUgyMS41NTE5TDE0LjMyNDkgMTAuNTFMMjIuODI2OSAyMS43NUgxNi4xNjk5TDEwLjk1NTkgMTQuOTMzTDQuOTg5OTEgMjEuNzVIMS42Nzk5MUw5LjQwOTkxIDEyLjkxNUwxLjI1MzkxIDIuMjVIOC4wNzk5MUwxMi43OTI5IDguNDgxTDE4LjI0MzkgMi4yNVpNMTcuMDgyOSAxOS43N0gxOC45MTU5TDcuMDgzOTEgNC4xMjZINS4xMTY5MUwxNy4wODI5IDE5Ljc3WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==);
+}
+.social-icon-instagram {
+  background-image: url(https://frontend-prod.b6zcdn.com/img/instagram.61dbd07.svg);
+}
+.socail-icon-vimeo {
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyOCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTAgNi41MzA5MkwxLjEzNzE5IDcuOTk1OTdDMS4xMzcxOSA3Ljk5NTk3IDMuNDgyODYgNi4xODAyMiA0LjI2NDc1IDcuMDg3ODJDNS4wNDY2NCA3Ljk5NTk3IDguMDMwNDkgMTguOTU3NyA5LjAyNjgxIDIwLjk4MDhDOS44OTYzOSAyMi43NTQ5IDEyLjI5NTIgMjUuMTAwOSAxNC45MjU1IDIzLjQyNDZDMTcuNTU0IDIxLjc0OTUgMjYuMjk2MyAxNC40MTgxIDI3Ljg2MDYgNS43NjExNkMyOS40MjQ0IC0yLjg5NDY2IDE3LjM0MDggLTEuMDgyMjQgMTYuMDYyMSA2LjQ1OTIyQzE5LjI1OTggNC41NzIzMyAyMC45Njc5IDcuMjI2MjEgMTkuMzMxMSAxMC4yMjk3QzE3LjY5NjYgMTMuMjMwNCAxNi4yMDQxIDE1LjE4NzggMTUuNDIyOCAxNS4xODc4QzE0LjY0MjYgMTUuMTg3OCAxNC4wNDE4IDEzLjE4MDMgMTMuMTQ3OSA5LjY3QzEyLjIyMjggNi4wNDA3MiAxMi4yMjkgLTAuNDk1ODg4IDguMzg2MzYgMC4yNDQ5NzVDNC43NjIwNiAwLjk0MzU5OSAwIDYuNTMwOTIgMCA2LjUzMDkyWiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==);
 }
