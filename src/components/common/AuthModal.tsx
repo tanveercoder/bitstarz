@@ -4,6 +4,7 @@ import useAuthStore from "../../stores/authStore";
 const AuthModal = () => {
   const closeAuthModal = useAuthStore((state) => state.closeModal);
   const changeSection = useAuthStore((state) => state.setActiveSection);
+  const activeSection = useAuthStore((state) => state.activeSection);
   return (
     <div className="fixed inset-0 backdrop-blur-xl bg-black/60 bg-opacity-50 flex items-center justify-center z-50">
       <div className="relative flex w-full max-w-5xl rounded-lg shadow-2xl overflow-hidden">
@@ -29,7 +30,7 @@ const AuthModal = () => {
 
         <div className="w-full lg:w-1/2 bg-white rounded-r-lg p-8 flex flex-col relative">
           <button
-            className="absolute -top-0 -right-0 text-white hover:text-gray-700 text-2xl"
+            className="absolute -top-0 -right-0 text-gray-600 hover:text-gray-700 text-2xl"
             onClick={closeAuthModal}
           >
             &times;
@@ -37,14 +38,22 @@ const AuthModal = () => {
 
           <div className="mb-6 flex justify-center space-x-4">
             <button
-              className="text-lg font-semibold text-gray-700 pb-2 border-b-2 border-transparent hover:border-blue-500"
+              className={`text-lg font-semibold  pb-2   ${
+                activeSection === "logIn"
+                  ? "border-blue-600 border-b-2 text-blue-600"
+                  : "border-b-0 text-gray-700"
+              } `}
               onClick={() => changeSection("logIn")}
             >
               Log In
             </button>
             <button
-              className="text-lg font-semibold text-blue-600 pb-2 border-b-2 border-blue-600"
-              onClick={() => changeSection("signIn")}
+              className={`text-lg font-semibold  pb-2  ${
+                activeSection === "signUp"
+                  ? "border-b-2 border-blue-600 text-blue-600"
+                  : "border-b-0 text-gray-700"
+              } `}
+              onClick={() => changeSection("signUp")}
             >
               Sign Up
             </button>
@@ -105,6 +114,7 @@ const AuthModal = () => {
                 id="receive_bonuses"
                 type="checkbox"
                 className="h-4 w-4 text-blue-600 border-gray-300 rounded mt-1"
+                readOnly
               />
               <label htmlFor="receive_bonuses" className="ml-2 text-gray-700">
                 I want to receive free bonuses every week{" "}
@@ -118,6 +128,7 @@ const AuthModal = () => {
                 type="checkbox"
                 className="h-4 w-4 text-blue-600 border-gray-300 rounded mt-1"
                 checked
+                readOnly
               />
               <label htmlFor="terms_conditions" className="ml-2 text-gray-700">
                 I agree to the
