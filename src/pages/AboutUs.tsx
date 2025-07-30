@@ -92,7 +92,7 @@ const AboutUsPage: React.FC = () => {
     <div
       role="main"
       className="
-      bg-gray-900 text-white
+       text-white
       min-h-screen
       font-sans /* Assuming Inter font is applied globally or via Tailwind config */
     "
