@@ -47,7 +47,7 @@ const Footer: React.FC = () => {
         {/* You'd place content for footer__inner sections here */}
 
         <div className=" flex items-center justify-center ">
-          <ul className="items-center flex gap-[20px] justify-center pointer-events-none">
+          <ul className="items-center flex gap-[8px] lg:gap-[20px] justify-center pointer-events-none">
             {socialLinksData.map((link) => (
               <SocialIcon key={link.id} link={link} />
             ))}
@@ -93,14 +93,14 @@ const Footer: React.FC = () => {
       </div>
 
       <div className="text-[#9ea4ae] flex flex-col leading-[1.5] mx-auto max-w-[1420px] pt-[15px] px-[45px] pb-[50px] w-full">
-        <div className=" flex items-center gap-[20px] ">
+        <div className=" flex flex-col lg:flex-row lg:items-center gap-[20px] ">
           <p className="mr-auto">
             Copyright &copy; 2014-2025 BitStarz. All Rights Reserved.
           </p>
-          <ul className="flex gap-[30px]">
+          <ul className="flex gap-[10px] lg:gap-[30px]">
             {copyrightNavLinksData.map((link) => (
               <li key={link.id}>
-                <a href={link.href} className="">
+                <a href={link.href} className="text-[10px] lg:text-xl">
                   {link.text}
                 </a>
               </li>
