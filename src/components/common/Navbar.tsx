@@ -111,81 +111,101 @@ const Navbar = () => {
   const openAuthSection = useAuthStore((state) => state.openModal);
 
   return (
-    <div className="fixed top-0 left-0 w-full z-50 bg-[#0d0d0d] shadow-md">
-      <div className="flex items-center h-[56px] px-4 lg:px-6 space-x-3">
-        {/* Hamburger */}
+    <div className="fixed left-0 top-0 w-full z-50 bg-[#0d0d0d] shadow-md px-4 h-[56px] flex items-center justify-between">
+      {/* Left: Hamburger + Logo */}
+      <div className="flex items-center space-x-3">
         <button
           onClick={toggleSidebar}
-          className="flex items-center justify-center w-[40px] h-[40px] rounded-full transition-colors duration-300 ease-in-out focus:outline-none"
+          className="relative w-[36px] h-[36px] flex items-center justify-center"
         >
-          <div className="relative flex flex-col justify-between w-[22px] h-[16px]">
+          {/* Container for the hamburger lines to manage spacing and rotation origin */}
+          <div className="relative flex flex-col justify-between w-[60%] h-[20px]">
+            {/* Top line */}
             <span
-              className={`block h-[2px] bg-white rounded-sm transition-all duration-300 ${
-                isOpen ? "rotate-45 translate-y-[6px]" : ""
-              }`}
+              className={`block w-[80%] h-[3px] bg-white rounded-sm transition-all duration-300 ease-in-out
+                      ${isOpen ? "rotate-45 translate-y-[8.5px]" : ""}`}
             ></span>
+            {/* Middle line */}
             <span
-              className={`block h-[2px] bg-white rounded-sm transition-all duration-300 ${
-                isOpen ? "opacity-0" : ""
-              }`}
+              className={`block w-full h-[3px] bg-white rounded-sm transition-all duration-300 ease-in-out
+                      ${isOpen ? "opacity-0" : ""}`}
             ></span>
+            {/* Bottom line */}
             <span
-              className={`block h-[2px] bg-white rounded-sm transition-all duration-300 ${
-                isOpen ? "-rotate-45 -translate-y-[6px]" : ""
-              }`}
+              className={`block w-[80%] h-[3px] bg-white rounded-sm transition-all duration-300 ease-in-out
+                      ${isOpen ? "-rotate-45 -translate-y-[8.5px]" : ""}`}
             ></span>
           </div>
         </button>
 
-        {/* Logo */}
-        <a href="/" className="flex-shrink-0">
-          <img src={BitstarzLogo} alt="Logo" className="w-[100px] lg:w-[121px]" />
+        <a href="/">
+          <img src={BitstarzLogo} alt="Logo" className="w-[110px] h-auto" />
         </a>
+      </div>
 
-        {/* Search - hidden on small, shown on lg+ */}
-        <div className="hidden lg:flex items-center bg-[#1b1928] rounded-md h-[36px] px-3 space-x-2 flex-1 max-w-[400px] ml-4">
-          <BiSearch className="w-[17px] h-[17px] text-[#d3d7bd]" />
-          <input
-            type="text"
-            placeholder="Find game or game studio (try roulette, books...)"
-            className="bg-transparent text-[#d3d7bd] w-full focus:outline-none"
-          />
-        </div>
+      {/* Right section for mobile/tablet */}
+      <div className="flex items-center space-x-2 lg:hidden">
+        <button
+          className="bg-[#2b2740] text-white text-sm font-bold px-4 py-2 rounded-md"
+          onClick={() => {
+            setAuthSection("logIn");
+            openAuthSection();
+          }}
+        >
+          LOG IN
+        </button>
+        <button
+          className="text-black text-sm font-bold px-4 py-2 rounded-md 
+            bg-gradient-to-br from-[#ffe141] via-[#ffe927] to-[#f2b61b]
+            shadow-[0_0_6px_rgba(255,220,129,0.6),inset_0_-4px_8px_rgba(242,156,27,0.8),inset_0_4px_8px_hsla(0,0%,100%,0.45),inset_0_0_8px_rgba(255,92,0,0.25)]"
+          onClick={() => {
+            setAuthSection("signUp");
+            openAuthSection();
+          }}
+        >
+          SIGN UP
+        </button>
+        <button className="w-9 h-9 bg-[#2b2740] rounded-md flex items-center justify-center">
+          <BiSearch className="text-white w-[18px] h-[18px]" />
+        </button>
+      </div>
 
-        {/* Buttons aligned right */}
-        <div className="flex items-center space-x-2 ml-auto">
-          {/* Log in */}
-          <button
-            className="uppercase bg-[#2b2740] text-white text-[13px] font-bold leading-[16px] rounded-md px-3 lg:px-5 py-[8px]"
-            onClick={() => {
-              setAuthSection("logIn");
-              openAuthSection();
-            }}
-          >
-            Log in
-          </button>
+      {/* Desktop Search Bar */}
+      <div className="hidden lg:flex items-center bg-[#1b1928] rounded-md px-3 py-2 ml-5 w-[450px]">
+        <BiSearch className="text-[#d3d7bd] w-4 h-4" />
+        <input
+          type="text"
+          placeholder="Find game or game studio (try roulette, books...)"
+          className="bg-transparent text-[#d3d7bd] ml-2 w-full focus:outline-none"
+        />
+      </div>
 
-          {/* Sign up */}
-          <button
-            className="uppercase text-black text-[13px] font-bold leading-[16px] rounded-md px-3 lg:px-5 py-[8px]
-              border border-[rgba(45,11,3,0.6)] bg-[linear-gradient(120deg,#ffe141,#ffe927,#f2b61b)]
-              shadow-[0_0_6px_rgba(255,220,129,0.6),inset_0_-6px_10px_rgba(242,156,27,0.8),inset_0_6px_10px_hsla(0,0%,100%,0.45),inset_0_0_11px_rgba(255,92,0,0.25)]
-              relative transition-all duration-250 ease-in-out
-              before:bg-gradient-to-br before:from-[#ffe454] before:via-[#fff597] before:to-[#ffd25e]
-              before:rounded-[6px] before:h-full before:w-full before:opacity-0
-              before:transition-opacity before:duration-250 before:ease-in-out hover:before:opacity-100"
-            onClick={() => {
-              setAuthSection("signUp");
-              openAuthSection();
-            }}
-          >
-            Sign up
-          </button>
-        </div>
+      {/* Desktop Auth Buttons */}
+      <div className="hidden lg:flex items-center space-x-2 ml-auto">
+        <button
+          className="bg-[#2b2740] text-white text-sm font-bold px-4 py-2 rounded-md"
+          onClick={() => {
+            setAuthSection("logIn");
+            openAuthSection();
+          }}
+        >
+          LOG IN
+        </button>
+        <button
+          className="text-black text-sm font-bold px-4 py-2 rounded-md 
+            bg-gradient-to-br from-[#ffe141] via-[#ffe927] to-[#f2b61b]
+            shadow-[0_0_6px_rgba(255,220,129,0.6),inset_0_-4px_8px_rgba(242,156,27,0.8),inset_0_4px_8px_hsla(0,0%,100%,0.45),inset_0_0_8px_rgba(255,92,0,0.25)]"
+          onClick={() => {
+            setAuthSection("signUp");
+            openAuthSection();
+          }}
+        >
+          SIGN UP
+        </button>
       </div>
     </div>
   );
 };
 
 export default Navbar;
-//RAHIL CODE START
+//RAHIL CODE end
