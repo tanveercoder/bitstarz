@@ -156,11 +156,7 @@ export const sidebarItems = [
       },
     ],
   },
-  {
-    text: "VIP",
-    href: "/vip-starz-club",
-    icon_id: "i-icon-vip",
-  },
+
   {
     text: "Promotions",
     href: "#",
@@ -234,6 +230,11 @@ export const sidebarItems = [
     ],
   },
   {
+    text: "VIP",
+    href: "/vip-starz-club",
+    icon_id: "i-icon-vip",
+  },
+  {
     text: "Help",
     href: "#",
     is_opened: false,
@@ -305,7 +306,7 @@ export const sidebarItems = [
     sub_items: [
       {
         text: "About Us",
-        href: "#",
+        href: "/about-us",
         icon_id: "i-icon-right",
         is_active: false,
         has_badge: false,
@@ -313,7 +314,7 @@ export const sidebarItems = [
       },
       {
         text: "Terms & Conditions",
-        href: "#",
+        href: "/terms",
         icon_id: "i-icon-right",
         is_active: false,
         has_badge: false,

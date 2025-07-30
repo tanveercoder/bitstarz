@@ -8,6 +8,12 @@ import AuthModal from "./components/common/AuthModal";
 import useAuthStore from "./stores/authStore";
 import Sidebar from "./components/common/Sidebar";
 import SidePanelButtons from "./components/common/SidePanelButtons";
+import { lazy } from "react";
+const VipPage = lazy(() => import("../src/pages/Vip"));
+const AboutUsPage = lazy(() => import("../src/pages/AboutUs"));
+const TermsAndConditionPage = lazy(
+  () => import("../src/pages/TermsAndConditions")
+);
 
 function App() {
   const isAuthModalOpen = useAuthStore((state) => state.isOpen);
@@ -20,6 +26,9 @@ function App() {
         <SidePanelButtons />
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/vip-starz-club" element={<VipPage />} />
+          <Route path="/about-us" element={<AboutUsPage />} />
+          <Route path="/terms" element={<TermsAndConditionPage />} />
         </Routes>
         <Footer />
       </BrowserRouter>

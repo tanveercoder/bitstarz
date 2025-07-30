@@ -60,6 +60,7 @@ const SidePanelButtons = () => {
           >
             {languages.map((lang) => (
               <a
+                key={lang.id}
                 href={`#${lang.href}`}
                 className="inline-block h-[40px] ml-[3px] w-[40px]"
               >
@@ -97,7 +98,7 @@ const SidePanelButtons = () => {
             <div>
               <ul>
                 {helpPanelItems.map((item) => (
-                  <li className="border-b border-[#3c3955]">
+                  <li className="border-b border-[#3c3955]" key={item.id}>
                     <a
                       href={item.href}
                       className="items-center  text-[#d3d7db] w-full
@@ -173,12 +174,12 @@ const SidePanelButtons = () => {
                       d="M27.2 0l8.4 17 18.8 2.7L40.8 33 44 51.7 27.2 43l-16.8 8.7L13.6 33 0 19.7 18.8 17l8.4-17"
                     ></path>
                   </defs>
-                  <g fill="none" fill-rule="evenodd">
+                  <g fill="none" fillRule="evenodd">
                     <g transform="translate(4 4)">
                       <use fill="transparent" xlinkHref="#quality-a"></use>
                       <rect
                         stroke="#3A3A3A"
-                        stroke-width="4"
+                        strokeWidth="4"
                         width="438"
                         height="252"
                         rx="40"
@@ -187,13 +188,13 @@ const SidePanelButtons = () => {
                     <g fill="#D7D7D7" y="27">
                       <text
                         opacity=".8"
-                        font-family="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
-                        font-size="24"
+                        fontFamily="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+                        fontSize="24"
                         transform="translate(0 148)"
                         x="50%"
                         y="50%"
                       >
-                        <tspan y="27" text-anchor="middle">
+                        <tspan y="27" textAnchor="middle">
                           4.5/5.0 - 885 ratings
                         </tspan>
                       </text>
@@ -206,9 +207,9 @@ const SidePanelButtons = () => {
                     </g>
                     <text
                       opacity=".8"
-                      font-family="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
-                      font-size="22"
-                      letter-spacing=".191304"
+                      fontFamily="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+                      fontSize="22"
+                      letterSpacing=".191304"
                       fill="#D7D7D7"
                       transform="translate(4 204)"
                     >
@@ -218,8 +219,8 @@ const SidePanelButtons = () => {
                     </text>
                     <text
                       opacity=".8"
-                      font-family="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
-                      font-size="22"
+                      fontFamily="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+                      fontSize="22"
                       fill="#D7D7D7"
                       transform="translate(4 204)"
                     >
@@ -228,38 +229,38 @@ const SidePanelButtons = () => {
                       </tspan>
                     </text>
                     <text
-                      font-family="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
-                      font-size="28"
-                      font-weight="500"
+                      fontFamily="-apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+                      fontSize="28"
+                      fontWeight="500"
                       fill="#D7D7D7"
                       transform="translate(0 4)"
                       x="50%"
                       y="50%"
                     >
-                      <tspan y="51" text-anchor="middle" letter-spacing="0">
+                      <tspan y="51" textAnchor="middle" letterSpacing="0">
                         EXCELLENT SERVICE
                       </tspan>
                     </text>
-                    <g fill-rule="nonzero" fill="#D46D39">
+                    <g fillRule="nonzero" fill="#D46D39">
                       <path
                         d="M79.18 80l8.39 17.02 18.79 2.72-13.59 13.25 3.2 18.71-16.79-8.83-16.8 8.83 3.21-18.71L52 99.74l18.78-2.72L79.18 80"
                         fill="#D46D39"
-                        fill-rule="nonzero"
+                        fillRule="nonzero"
                       ></path>
                       <path
                         d="M150.18 80l8.39 17.02 18.79 2.72-13.59 13.25 3.2 18.71-16.79-8.83-16.8 8.83 3.21-18.71L123 99.74l18.78-2.72 8.4-17.02"
                         fill="#D46D39"
-                        fill-rule="nonzero"
+                        fillRule="nonzero"
                       ></path>
                       <path
                         d="M221.18 80l8.39 17.02 18.79 2.72-13.59 13.25 3.2 18.71-16.79-8.83-16.8 8.83 3.21-18.71L194 99.74l18.78-2.72 8.4-17.02"
                         fill="#D46D39"
-                        fill-rule="nonzero"
+                        fillRule="nonzero"
                       ></path>
                       <path
                         d="M292.18 80l8.39 17.02 18.79 2.72-13.59 13.25 3.2 18.71-16.79-8.83-16.8 8.83 3.21-18.71L265 99.74l18.78-2.72 8.4-17.02"
                         fill="#D46D39"
-                        fill-rule="nonzero"
+                        fillRule="nonzero"
                       ></path>
                       <g transform="translate(336 80)">
                         <mask id="d" fill="#fff">
@@ -267,7 +268,7 @@ const SidePanelButtons = () => {
                         </mask>
                         <use
                           fill="#D46D39"
-                          fill-rule="nonzero"
+                          fillRule="nonzero"
                           xlinkHref="#c"
                         ></use>
                         <path
