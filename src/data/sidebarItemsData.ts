@@ -330,7 +330,7 @@ export const sidebarItems = [
       },
       {
         text: "Payments",
-        href: "#",
+        href: "/payments",
         icon_id: "i-icon-right",
         is_active: false,
         has_badge: false,

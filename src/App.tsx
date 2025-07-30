@@ -14,6 +14,7 @@ const AboutUsPage = lazy(() => import("../src/pages/AboutUs"));
 const TermsAndConditionPage = lazy(
   () => import("../src/pages/TermsAndConditions")
 );
+const PaymentMethodPage = lazy(() => import("./pages/PaymentMethodPage"));
 
 function App() {
   const isAuthModalOpen = useAuthStore((state) => state.isOpen);
@@ -29,6 +30,7 @@ function App() {
           <Route path="/vip-starz-club" element={<VipPage />} />
           <Route path="/about-us" element={<AboutUsPage />} />
           <Route path="/terms" element={<TermsAndConditionPage />} />
+          <Route path="/payments" element={<PaymentMethodPage />} />
         </Routes>
         <Footer />
       </BrowserRouter>
