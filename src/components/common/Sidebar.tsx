@@ -6,7 +6,7 @@ import { BiChevronDown } from "react-icons/bi";
 
 const Sidebar = () => {
   const isSidebarOpen = useSidebarStore((state) => state.isOpen);
-  const isSubMenuOpen = useSidebarStore((state) => state.isSubMenuOpen);
+  const openSubMenu = useSidebarStore((state) => state.openSubMenus);
   const toggleSubMenu = useSidebarStore((state) => state.toggleSubMenu);
 
   return (
@@ -29,9 +29,6 @@ const Sidebar = () => {
         <ul>
           {sidebarItems.map((data) => {
             const hasSubItems = data.sub_items && data.sub_items.length > 0;
-            const isCurrentSubMenuOpen = useSidebarStore((state) =>
-              state.isSubMenuOpen(data.text)
-            );
 
             return (
               <li key={data.icon_id} className="mb-1">
@@ -42,10 +39,6 @@ const Sidebar = () => {
                   onClick={(e) => {
                     if (hasSubItems) {
                       e.preventDefault(); // Prevent navigation if it has sub-items
-                      console.log("Toggle Sub Menu Triggered");
-                      console.log(
-                        `${data.text} submenu Open ${isSubMenuOpen(data.text)}`
-                      );
                       toggleSubMenu(data.text); // Toggle submenu state
                     }
                   }}
@@ -53,7 +46,7 @@ const Sidebar = () => {
                     items-center rounded-md cursor-pointer flex h-full min-h-[40px] py-0 pl-[13px]
                     pr-[5px] relative w-full no-underline transition-colors duration-200
                     ${
-                      isCurrentSubMenuOpen
+                      openSubMenu[data.text]
                         ? "bg-[#2b2740]"
                         : "hover:bg-[#2b2740]/60"
                     }
@@ -76,7 +69,7 @@ const Sidebar = () => {
                       className={`
                         items-center bg-[#2b2740] rounded-full flex h-[20px] justify-center ml-auto w-[20px]
                         transform transition-transform duration-200
-                        ${isCurrentSubMenuOpen ? "rotate-180" : ""}
+                        ${openSubMenu[data.text] ? "rotate-180" : ""}
                       `}
                     >
                       <BiChevronDown className="text-white" />
@@ -84,7 +77,7 @@ const Sidebar = () => {
                   )}
                 </a>
                 {/* Conditionally render sub-items based on submenu state */}
-                {hasSubItems && (
+                {hasSubItems && openSubMenu[data.text] && (
                   <ul
                     className="
                      rounded-md mt-1 mb-2

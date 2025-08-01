@@ -7,14 +7,12 @@ export const sidebarItems = [
   {
     text: "Games",
     href: "#",
-    is_opened: false,
     icon_id: "i-icon-games",
     sub_items: [
       {
         text: "Slots",
         href: "#",
         icon_id: "i-icon-slots",
-        is_active: false,
         has_badge: false,
         badge_text: null,
       },
@@ -22,7 +20,6 @@ export const sidebarItems = [
         text: "Table Games",
         href: "#",
         icon_id: "i-icon-table-games",
-        is_active: false,
         has_badge: false,
         badge_text: null,
       },
@@ -30,7 +27,7 @@ export const sidebarItems = [
         text: "BitStarz Originals",
         href: "#",
         icon_id: "i-icon-bitstarz-originals",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -38,7 +35,7 @@ export const sidebarItems = [
         text: "Jackpots",
         href: "#",
         icon_id: "i-icon-jackpots",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -46,7 +43,7 @@ export const sidebarItems = [
         text: "Live Casino",
         href: "#",
         icon_id: "i-icon-live-casino",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -54,7 +51,7 @@ export const sidebarItems = [
         text: "Bitcoin Games",
         href: "#",
         icon_id: "i-icon-bitcoin-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -62,7 +59,7 @@ export const sidebarItems = [
         text: "Top Games",
         href: "#",
         icon_id: "i-icon-top-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -70,7 +67,7 @@ export const sidebarItems = [
         text: "Exclusive Games",
         href: "#",
         icon_id: "i-icon-exclusive-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -78,7 +75,7 @@ export const sidebarItems = [
         text: "Trending Games",
         href: "#",
         icon_id: "i-icon-trending-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -86,7 +83,7 @@ export const sidebarItems = [
         text: "Game Shows",
         href: "#",
         icon_id: "i-icon-game-shows",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -94,7 +91,7 @@ export const sidebarItems = [
         text: "New Games",
         href: "#",
         icon_id: "i-icon-new-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -102,7 +99,7 @@ export const sidebarItems = [
         text: "Hold & Win",
         href: "#",
         icon_id: "i-icon-hold-and-win-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -110,7 +107,7 @@ export const sidebarItems = [
         text: "Megaways",
         href: "#",
         icon_id: "i-icon-megaways-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -118,7 +115,7 @@ export const sidebarItems = [
         text: "Buy Bonus Games",
         href: "#",
         icon_id: "i-icon-bonus",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -126,7 +123,7 @@ export const sidebarItems = [
         text: "Classic Slots",
         href: "#",
         icon_id: "i-icon-classic-slots-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -134,7 +131,7 @@ export const sidebarItems = [
         text: '"Book Of" Games',
         href: "#",
         icon_id: "i-icon-book-of-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -142,7 +139,7 @@ export const sidebarItems = [
         text: "Provably Fair Games",
         href: "#",
         icon_id: "i-icon-provably-fair-games",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -150,7 +147,7 @@ export const sidebarItems = [
         text: "Bet Along",
         href: "#",
         icon_id: "i-icon-livespin",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -160,14 +157,14 @@ export const sidebarItems = [
   {
     text: "Promotions",
     href: "#",
-    is_opened: false,
+
     icon_id: "i-icon-promotions",
     sub_items: [
       {
         text: "Bonuz Mania",
         href: "#",
         icon_id: "i-icon-bonus",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -175,7 +172,7 @@ export const sidebarItems = [
         text: "Jackpotz Mania",
         href: "#",
         icon_id: "i-icon-jpm",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -183,7 +180,7 @@ export const sidebarItems = [
         text: "Welcome Package",
         href: "#",
         icon_id: "i-icon-bonus",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -191,7 +188,7 @@ export const sidebarItems = [
         text: "Level Up Adventure",
         href: "#",
         icon_id: "i-icon-level-up",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -199,7 +196,7 @@ export const sidebarItems = [
         text: "Piggyz Mania",
         href: "#",
         icon_id: "i-icon-bonus",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -207,7 +204,7 @@ export const sidebarItems = [
         text: "Originals Tournament",
         href: "#",
         icon_id: "i-icon-tournament",
-        is_active: false,
+
         has_badge: true,
         badge_text: "New",
       },
@@ -215,7 +212,7 @@ export const sidebarItems = [
         text: "Slot Wars",
         href: "#",
         icon_id: "i-icon-tournament",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -223,7 +220,7 @@ export const sidebarItems = [
         text: "Table Wars",
         href: "#",
         icon_id: "i-icon-tournament",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -237,14 +234,14 @@ export const sidebarItems = [
   {
     text: "Help",
     href: "#",
-    is_opened: false,
+
     icon_id: "i-icon-help-center",
     sub_items: [
       {
         text: "FAQ",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -252,7 +249,7 @@ export const sidebarItems = [
         text: "About Bitcoin",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -260,7 +257,7 @@ export const sidebarItems = [
         text: "Instant BTC to EUR exchanger",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -268,7 +265,7 @@ export const sidebarItems = [
         text: "Provability Explained",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -276,7 +273,7 @@ export const sidebarItems = [
         text: "Play Safe",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -284,7 +281,7 @@ export const sidebarItems = [
         text: "Complaints",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -292,7 +289,7 @@ export const sidebarItems = [
         text: "How to Buy Crypto",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -308,7 +305,7 @@ export const sidebarItems = [
         text: "About Us",
         href: "/about-us",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -316,7 +313,7 @@ export const sidebarItems = [
         text: "Terms & Conditions",
         href: "/terms",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -324,7 +321,7 @@ export const sidebarItems = [
         text: "Bonus Terms & Conditions",
         href: "#",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -332,7 +329,7 @@ export const sidebarItems = [
         text: "Payments",
         href: "/payments",
         icon_id: "i-icon-right",
-        is_active: false,
+
         has_badge: false,
         badge_text: null,
       },
@@ -384,7 +381,7 @@ export const sidebarItems = [
   {
     text: "English",
     href: "#",
-    is_opened: false,
+
     icon_id: null,
     sub_items: [
       {
@@ -402,7 +399,7 @@ export const sidebarItems = [
             text: "Русский",
             href: "/ru/privacy-policy",
             title: "Русский",
-            is_active: false,
+
             flag_src: "https://admin-prod.b6zcdn.com/flags/ru.png",
             flag_alt: "ru country flag",
           },
@@ -410,7 +407,7 @@ export const sidebarItems = [
             text: "中文",
             href: "/zh-CN/privacy-policy",
             title: "中文",
-            is_active: false,
+
             flag_src: "https://admin-prod.b6zcdn.com/flags/cn.png",
             flag_alt: "cn country flag",
           },
@@ -418,7 +415,7 @@ export const sidebarItems = [
             text: "日本語",
             href: "/ja/privacy-policy",
             title: "日本語",
-            is_active: false,
+
             flag_src: "https://admin-prod.b6zcdn.com/flags/jp.png",
             flag_alt: "jp country flag",
           },
