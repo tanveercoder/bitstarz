@@ -13,7 +13,7 @@ const BonusCards: React.FC<BonusCardsProps> = ({ bonus }) => {
       className={
         bonus.className +
         "items-center rounded-[10px] text-white flex flex-col text-[18px] w-full" +
-        "font-semibold justify-center leading-[1.5] py-[70px] pb-[80px] relative text-center"
+        "font-semibold justify-center leading-[1.5] py-[70px] pb-[70px] relative text-center aspect-[198/220]"
       }
     >
       <img
@@ -22,7 +22,7 @@ const BonusCards: React.FC<BonusCardsProps> = ({ bonus }) => {
         height={bonus.height}
         alt={bonus.alt}
         className="max-w-[32%] mb-[20px] max-h-[154px] 
-        w-auto relative h-auto align-middle aspect-[198/278] overflow-clip"
+        w-auto relative h-auto align-middle aspect-[198/240] overflow-clip"
       />
       <span
         className="relative shadow-text-[0_4px_8px_rgba(22,20,33,0.15)]
