@@ -1,3 +1,4 @@
+import React, { useState, useEffect } from "react";
 import ExchangeBanner from "../components/home/ExchangeBanner";
 import GameSwiperSection from "../components/home/GameSwiperSection";
 import TestimonialSlide from "../components/home/TestimonialSlide";
@@ -24,11 +25,22 @@ import LetsGetStarted from "../components/home/LetsGetStarted";
 import Header from "../components/home/Header";
 import Bonus from "../components/home/Bonus";
 import Jackpot from "../components/home/Jackpot";
+import TestimonialCarousel from "../components/home/TestimonialCarousel";
 
 const Home = () => {
   // const changeCurrency = useSelectedCurrencyInDepositStore(
   //   (state) => state.setSelectedCurrency
   // );
+
+   const [width, setWidth] = useState(
+    typeof window !== "undefined" ? window.innerWidth : 1000
+  );
+
+  useEffect(() => {
+    const handleResize = () => setWidth(window.innerWidth);
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
   return (
     <div className="w-full ">
       <Header />
@@ -46,10 +58,11 @@ const Home = () => {
         gameList={topGamesData}
         redirectionLink="/games/topgames"
       />
-      <section
-        className="max-w-[1420px] grid grid-cols-3 items-start
-       gap-x-[15px] gap-y-[35px] mx-auto px-[45px] mt-[30px] mb-[50px]"
-      >
+
+      {/* {1st card} */}
+     <section className="max-w-[1420px] grid grid-cols-1 lg:grid-cols-3 items-start gap-x-[15px] gap-y-[35px] mx-auto px-[15px] md:px-[45px] mt-[30px] mb-[50px]">
+
+
         <section className="items-center flex flex-col relative">
           <div className="top-[45px]  absolute z-[1] ">
             <img
@@ -85,7 +98,7 @@ const Home = () => {
               flex
               flex-col
               h-full
-              min-h-[365px]
+              min-h-[375px]
               overflow-hidden
               
               relative
@@ -122,10 +135,10 @@ const Home = () => {
             before:h-full before:w-full
             before:opacity-0
             before:transition-opacity before:duration-250 before:ease-in-out
-            hover:before:opacity-100
+            hover:before:opacity-100 
               "
               >
-                <span className="text-[14px] font-bold block relative leading-[17px]">
+                <span className="text-[14px] font-bold block relative leading-[17px] ">
                   Deposit Now and Win
                 </span>
               </button>
@@ -275,7 +288,7 @@ const Home = () => {
               flex
               flex-col
               h-full
-              min-h-[365px]
+              min-h-[375px]
               overflow-hidden
               pt-[80px]
               relative
@@ -419,7 +432,7 @@ const Home = () => {
       />
       <Jackpot />
       <Bonus />
-      <TestimonialSlide />
+      {width > 850 ? <TestimonialSlide /> : <TestimonialCarousel />}
       <LetsGetStarted />
     </div>
   );
