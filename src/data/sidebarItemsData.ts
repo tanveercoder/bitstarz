@@ -239,7 +239,7 @@ export const sidebarItems = [
     sub_items: [
       {
         text: "FAQ",
-        href: "#",
+        href: "/faq",
         icon_id: "i-icon-right",
 
         has_badge: false,
