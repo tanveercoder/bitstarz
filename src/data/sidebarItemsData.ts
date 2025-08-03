@@ -319,7 +319,7 @@ export const sidebarItems = [
       },
       {
         text: "Bonus Terms & Conditions",
-        href: "#",
+        href: "/bonus-terms-and-conditions",
         icon_id: "i-icon-right",
 
         has_badge: false,
