@@ -15,6 +15,7 @@ const TermsAndConditionPage = lazy(
   () => import("../src/pages/TermsAndConditions")
 );
 const PaymentMethodPage = lazy(() => import("./pages/PaymentMethodPage"));
+const PrivacyPolicyPage = lazy(() => import("./pages/PrivacyPolicy"));
 const BonusTermsAndConditionPage = lazy(
   () => import("./pages/BonusTermsAndCondition")
 );
@@ -34,6 +35,7 @@ function App() {
           <Route path="/about-us" element={<AboutUsPage />} />
           <Route path="/terms" element={<TermsAndConditionPage />} />
           <Route path="/payments" element={<PaymentMethodPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
           <Route
             path="/bonus-terms-and-conditions"
             element={<BonusTermsAndConditionPage />}
