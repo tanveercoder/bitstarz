@@ -7,7 +7,7 @@ import {
 
 const ProvabilityExplained = () => {
   return (
-    <div className=" text-white min-h-screen pt-24 ">
+    <div className=" text-white min-h-screen pt-24 px-4 lg:px-10 ">
       <div className="max-w-5xl mx-auto">
         <h1 className="text-4xl sm:text-5xl font-bold text-white mb-8 text-start">
           Provability Explained
