@@ -21,6 +21,7 @@ const BonusTermsAndConditionPage = lazy(
 );
 const FaqPage = lazy(() => import("./pages/Faq"));
 const AboutBitcoinPage = lazy(() => import("./pages/AboutBitcoin"));
+const BTCToEURExchangerPage = lazy(() => import("./pages/BTCToEURExchanger"));
 
 function App() {
   const isAuthModalOpen = useAuthStore((state) => state.isOpen);
@@ -44,6 +45,10 @@ function App() {
           />
           <Route path="/faq" element={<FaqPage />} />
           <Route path="/about-bitcoin" element={<AboutBitcoinPage />} />
+          <Route
+            path="/btc-to-eur-exchanger"
+            element={<BTCToEURExchangerPage />}
+          />
         </Routes>
 
         <Footer />

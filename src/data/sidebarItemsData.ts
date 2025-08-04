@@ -255,7 +255,7 @@ export const sidebarItems = [
       },
       {
         text: "Instant BTC to EUR exchanger",
-        href: "#",
+        href: "/btc-to-eur-exchanger",
         icon_id: "i-icon-right",
 
         has_badge: false,
