@@ -247,7 +247,7 @@ export const sidebarItems = [
       },
       {
         text: "About Bitcoin",
-        href: "#",
+        href: "/about-bitcoin",
         icon_id: "i-icon-right",
 
         has_badge: false,
