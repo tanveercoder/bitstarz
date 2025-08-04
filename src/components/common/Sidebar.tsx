@@ -8,10 +8,11 @@ const Sidebar = () => {
   const isSidebarOpen = useSidebarStore((state) => state.isOpen);
   const openSubMenu = useSidebarStore((state) => state.openSubMenus);
   const toggleSubMenu = useSidebarStore((state) => state.toggleSubMenu);
+  const closeSidebar = useSidebarStore((state) => state.toggleSidebar);
 
   return (
     <div
-      className={`fixed top-[56px] bottom-0 left-0  ${
+      className={`fixed lg:top-[56px] top-0 bottom-0 left-0  ${
         isSidebarOpen ? "w-full lg:w-[240px]" : "w-0 lg:w-0"
       } z-[103] overflow-hidden  `}
     >
@@ -19,9 +20,13 @@ const Sidebar = () => {
         <img
           src="https://frontend-prod.b6zcdn.com/img/bitstarz-logo.848832b.svg"
           alt="Bitstarz logo"
-          className="mx-auto max-w-full h-auto align-middle overflow-clip"
+          className="mx-auto max-w-full h-auto align-middle overflow-clip absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
         />
-        <button className="bg-[#2b2740] hover:bg-[#3c3955] disabled:text-[#57546e]">
+        <button
+          className="bg-[#2b2740] hover:bg-[#3c3955] disabled:text-[#57546e]
+          absolute top-1/2 right-[15px] -translate-y-1/2 p-2 rounded-md"
+          onClick={closeSidebar}
+        >
           <IoClose className="text-xl text-white" />
         </button>
       </div>

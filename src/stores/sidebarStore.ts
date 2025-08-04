@@ -7,7 +7,7 @@ export interface SidebarState {
   toggleSubMenu: (itemText: string) => void;
 }
 
-const useSidebarStore = create<SidebarState>((set, get) => ({
+const useSidebarStore = create<SidebarState>((set) => ({
   isOpen: false,
   openSubMenus: {},
   toggleSidebar: () => set((state) => ({ isOpen: !state.isOpen })),
