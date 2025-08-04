@@ -271,7 +271,7 @@ export const sidebarItems = [
       },
       {
         text: "Play Safe",
-        href: "#",
+        href: "/play-safe",
         icon_id: "i-icon-right",
 
         has_badge: false,
