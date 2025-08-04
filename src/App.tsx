@@ -26,6 +26,8 @@ const ProvabilityExplainedPage = lazy(
   () => import("./pages/ProvabilityExplained")
 );
 
+const PlaySafePage = lazy(() => import("./pages/PlaySafe"));
+
 function App() {
   const isAuthModalOpen = useAuthStore((state) => state.isOpen);
   return (
@@ -56,6 +58,7 @@ function App() {
             path="/provability-explained"
             element={<ProvabilityExplainedPage />}
           />
+          <Route path="/play-safe" element={<PlaySafePage />} />
         </Routes>
 
         <Footer />
