@@ -263,7 +263,7 @@ export const sidebarItems = [
       },
       {
         text: "Provability Explained",
-        href: "#",
+        href: "/provability-explained",
         icon_id: "i-icon-right",
 
         has_badge: false,
