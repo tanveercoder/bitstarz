@@ -19,6 +19,7 @@ const PrivacyPolicyPage = lazy(() => import("./pages/PrivacyPolicy"));
 const BonusTermsAndConditionPage = lazy(
   () => import("./pages/BonusTermsAndCondition")
 );
+const FaqPage = lazy(() => import("./pages/Faq"));
 
 function App() {
   const isAuthModalOpen = useAuthStore((state) => state.isOpen);
@@ -40,6 +41,7 @@ function App() {
             path="/bonus-terms-and-conditions"
             element={<BonusTermsAndConditionPage />}
           />
+          <Route path="/faq" element={<FaqPage />} />
         </Routes>
         <Footer />
       </BrowserRouter>
